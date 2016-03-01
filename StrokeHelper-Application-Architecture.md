@@ -29,3 +29,13 @@ In this application, rather than creating an Activity for each of the four main 
 ![](https://cloud.githubusercontent.com/assets/3183689/13439006/3e155da2-dff4-11e5-93a6-496d52b861cd.jpg)
 
                     Figure 1 Architecture of StrokeHelper
+
+
+We use SQLite database in this application for data persistent, and we apply DAO pattern. Classes in the package "data" are for this purpose.
+
+- Class DataBaseManage is responsible for execute sql to communicate with the database.
+
+- AppViewModel works as a ViewModel to separate data handling from Fragments and Activities.
+
+- Rest Classes name ended with TableDAO are corresponding Data access objects(DAO).
+
