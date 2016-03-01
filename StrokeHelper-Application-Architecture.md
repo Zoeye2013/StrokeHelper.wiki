@@ -2,7 +2,7 @@ In this application, rather than creating an Activity for each of the four main 
 
 - Patient. Classes in package 'patient' are for the purpose to present Fragment content for Patient MenuItem. For example Class FragmentPatient.
 
-    - Process. Classes in package 'process' are for the purpose to present Fragment content for Process MenuItem. Process Fragment includes second level navigation menu:
+- Process. Classes in package 'process' are for the purpose to present Fragment content for Process MenuItem. Process Fragment includes second level navigation menu:
 
         - Door (FragmentDoor). Records the time when patient arrived.
 
@@ -16,13 +16,13 @@ In this application, rather than creating an Activity for each of the four main 
 
         - Medical history (FragmentAnemnesis). Collects patient's previous medical history, such as prior cerebrovascular incidents, history of diseases increasing tendency for bleeding, history of significant bleeding/ris within 1 month.
 
-    - Thrombolysis. Classes in package 'thrombolysis' are for the purpose to present Fragment content for Thrombolysis MenuItem. Thrombolysis Fragment also includes second level navigation menu:
+- Thrombolysis. Classes in package 'thrombolysis' are for the purpose to present Fragment content for Thrombolysis MenuItem. Thrombolysis Fragment also includes second level navigation menu:
 
         - Thrombolysis decision (FragmentThrombolysisDecision). Guides doctor to make the decision whether to give thrombolysis treatment, record the time when decision is made, and presents the contraindications and other important information for treatment.
 
         - Thrombolysis follow-up (FragmentThrombolysisFollowUp). Once the doctor decide to give thrombolysis treatment, the follow-up process is activated. It guides the dose of Alteplase should give to patient, and provide control CT, NIHSS test and Blood pressure follow-up, for following 24 hours.
 
-    - Summary. Classes in package 'summary' are for the purpose to present Fragment content for Summary MenuItem. FragmentSummary loads and presents data from classes such as SummaryGeneral, SummaryFindings, SummaryAnamnesis.
+- Summary. Classes in package 'summary' are for the purpose to present Fragment content for Summary MenuItem. FragmentSummary loads and presents data from classes such as SummaryGeneral, SummaryFindings, SummaryAnamnesis.
 
  Figure 1 show the architecture of StrokeHelper Application.
 
